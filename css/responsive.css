@@ -27,6 +27,22 @@
   .nl-form input{border-bottom:1px solid var(--gray-500);padding-bottom:10px;}
   .whatsapp-fab{width:48px;height:48px;bottom:16px;right:16px;}
   .social-grid{grid-template-columns:repeat(2,1fr);}
+
+  .hero-media {
+  width: 100%;
+  height: 70vh; /* Ajusta conforme a altura que queres no ecrã */
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  }
+
+  .hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;       /* Preenche o espaço sem esticar ou achatar */
+    object-position: center; /* Garante que o centro da imagem fica sempre visível */
+  }
 }
 
 /* Garantir que nada ultrapassa o ecrã */
