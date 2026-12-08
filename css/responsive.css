@@ -44,6 +44,40 @@
     object-position: center; /* Garante que o centro da imagem fica sempre visível */
   }
 
+  .product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.product-card {
+  min-width: 0;
+}
+
+.product-card img {
+  width: 100%;
+  aspect-ratio: 4 / 5; /* Mantém t-shirts, casacos, regatas e bonés alinhados */
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .product-grid {
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(165px, 65%);
+    grid-template-columns: none;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 10px;
+  }
+
+  .product-card {
+    scroll-snap-align: start;
+  }
+}
 
 }
 
