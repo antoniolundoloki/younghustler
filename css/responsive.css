@@ -43,6 +43,8 @@
     object-fit: cover;       /* Preenche o espaço sem esticar ou achatar */
     object-position: center; /* Garante que o centro da imagem fica sempre visível */
   }
+
+
 }
 
 /* Garantir que nada ultrapassa o ecrã */
